@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat History - Offline</title>
+    <link rel="icon" href="assets/icons/zoom.ico">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<style>
+
+</style>
+
+<body>
+<table style="width:100%">
+    <thead>
+    <tr>
+        <th class="th-name">Participants / Group Name</th>
+        <th class="th-type">Type</th>
+        <th class="th-time">Last Message Sent</th>
+        <th class="th-external">External</th>
+    </tr>
+    </thead>
+    <tbody id="tbody">
+    </tbody>
+</table>
+
+<div id="session-container">
+    <div id="session-header">
+        <div id="close-chat">x</div>
+        <div id="chat-name-header"></div>
+    </div>
+    <div id="chat-stream-container">
+    </div>
+</div>
+<input type="hidden" id="json-data" value="">
+<script src="./sessionData.js"></script>
+<script src="index.js"></script>
+</body>
+
+</html>
